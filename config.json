@@ -1,0 +1,51 @@
+{
+    "led": {
+        "target_key": "caps_lock",
+        "method": "auto",
+        "blink_speed_ms": 120,
+        "blink_pause_ms": 120,
+        "sequence_pause_ms": 400,
+        "restore_state": true
+    },
+    "ai_cheat": {
+        "enabled": true,
+        "hotkey": "ctrl+alt+s",
+        "api_key": "",
+        "model": "gemini-2.5-flash",
+        "stealth_mode": true,
+        "capture_mode": "fullscreen",
+        "prompt_template": "Analyze this screenshot. It contains a question or exam problem with multiple options/choices. Identify the question and determine the single correct answer choice. Respond in strictly the following format:\nANSWER: <digit>\nEXPLANATION: <short 1-line reason>\n\nRules for <digit>:\n1 = Option A / 1st option\n2 = Option B / 2nd option\n3 = Option C / 3rd option\n4 = Option D / 4th option\n5 = Option E / 5th option\n0 = Not a multiple choice question or unable to determine."
+    },
+    "app_monitor": {
+        "enabled": false,
+        "target_process": "Discord.exe",
+        "detection_mode": "title_or_flash",
+        "poll_interval_ms": 800,
+        "blink_count": 2,
+        "blink_speed_ms": 100
+    },
+    "vlc_rhythm": {
+        "enabled": false,
+        "host": "127.0.0.1",
+        "port": 8080,
+        "password": "vlcremote",
+        "use_audio_peak": true,
+        "audio_threshold": 0.14,
+        "cooldown_ms": 250,
+        "flash_duration_ms": 30
+    },
+    "web_zone": {
+        "enabled": false,
+        "zone_rect": null,
+        "check_interval_sec": 2.0,
+        "diff_threshold_pct": 2.0,
+        "blink_count": 3,
+        "url_mode": false,
+        "target_url": ""
+    },
+    "general": {
+        "theme": "dark",
+        "start_minimized": false,
+        "minimize_to_tray": true
+    }
+}
